@@ -1,4 +1,5 @@
 import React from "react";
+import accessFlowImg from '../assets/images/AccessFlow.png';
 import mock01 from '../assets/images/Project_1.png';
 import mock02 from '../assets/images/Project_2.png';
 import mock03 from '../assets/images/Project_3.png';
@@ -11,6 +12,26 @@ function Project() {
     <div className="projects-container" id="projects">
         <h1>Personal Projects</h1>
         <div className="projects-grid">
+            <div className="project">
+                <a href="https://access-flow-client.vercel.app" target="_blank" rel="noreferrer">
+                    <img src={accessFlowImg} className="zoom" alt="AccessFlow thumbnail" width="100%"/>
+                </a>
+                <h2>AccessFlow</h2>
+                <a href="https://github.com/Marwan-Essam55/AccessFlow" target="_blank" rel="noreferrer" style={{textDecoration: 'underline', marginRight: '16px'}}>
+                    Github Repository
+                </a>
+                <a href="https://access-flow-client.vercel.app" target="_blank" rel="noreferrer" style={{textDecoration: 'underline'}}>
+                    Live Demo
+                </a>
+
+                <p>AccessFlow is a full-stack Just-In-Time (JIT) Role-Based Access Control (RBAC) platform built with ASP.NET Core Web API and Angular. It replaces permanent privileges with time-bound permissions through a multi-stage approval workflow (Employee → Manager → IT), featuring real-time SignalR notifications, dynamic policy enforcement, instant revocation, and full audit logging.</p>
+                <div className="project-tags">
+                    {["ASP.NET Core", "Angular", "EF Core", "SignalR", "JWT", "SQL Server"].map((tag, i) => (
+                        <span key={i} className="project-tag">{tag}</span>
+                    ))}
+                </div>
+            </div>
+
             <div className="project">
                 <a href="https://edu-modern-alpha.vercel.app/" target="_blank" rel="noreferrer">
                     <img src={mock01} className="zoom" alt="EduModern thumbnail" width="100%"/>
