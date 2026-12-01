@@ -20,10 +20,6 @@ function Project() {
                 <a href="https://github.com/Marwan-Essam55/AccessFlow" target="_blank" rel="noreferrer" style={{textDecoration: 'underline', marginRight: '16px'}}>
                     Github Repository
                 </a>
-                <a href="https://access-flow-client.vercel.app" target="_blank" rel="noreferrer" style={{textDecoration: 'underline'}}>
-                    Live Demo
-                </a>
-
                 <p>AccessFlow is a full-stack Just-In-Time (JIT) Role-Based Access Control (RBAC) platform built with ASP.NET Core Web API and Angular. It replaces permanent privileges with time-bound permissions through a multi-stage approval workflow (Employee → Manager → IT), featuring real-time SignalR notifications, dynamic policy enforcement, instant revocation, and full audit logging.</p>
                 <div className="project-tags">
                     {["ASP.NET Core", "Angular", "EF Core", "SignalR", "JWT", "SQL Server"].map((tag, i) => (
